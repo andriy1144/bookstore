@@ -1,0 +1,1 @@
+import{i as e,n as t,t as n}from"./jsx-runtime-Dk72oS4N.js";var r=e(t(),1),i=n();function a({title:e}){return(0,r.useEffect)(()=>{let t=document.title;return document.title=`${e} | BookStore`,()=>{document.title=t}},[e]),(0,i.jsx)(`h1`,{className:`mb-4`,children:e})}export{a as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Dk72oS4N.js";var t=e();function n({id:e,title:n,children:r}){return(0,t.jsxs)(`section`,{id:e,"aria-labelledby":`${e}-title`,children:[(0,t.jsx)(`h2`,{id:`${e}-title`,children:n}),r]})}export{n as t};
